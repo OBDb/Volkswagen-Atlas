@@ -1,14 +1,14 @@
 command_id: 7E0.7E8.2211BD
 test_cases:
 - expected_values:
-    ATLAS_PQ35_OIL_LVL_CRIT: 1.2368
+    ATLAS_EOT_ECM: 36.1
   response: 7E8056211BD0C14
 - expected_values:
-    ATLAS_PQ35_OIL_LVL_CRIT: 1.4172
+    ATLAS_EOT_ECM: 81.2
   response: 7E8056211BD0DD7
 - expected_values:
-    ATLAS_PQ35_OIL_LVL_CRIT: 1.438
+    ATLAS_EOT_ECM: 86.4
   response: 7E8056211BD0E0B
 - expected_values:
-    ATLAS_PQ35_OIL_LVL_CRIT: 1.4408
+    ATLAS_EOT_ECM: 87.1
   response: 7E8056211BD0E12
