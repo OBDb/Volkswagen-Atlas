@@ -1,4 +1,4 @@
-command_id: 70E.778.221945|fc=1
+command_id: 70E.778.221945|fc=1,f=2027-;-2024
 test_cases:
 - expected_values:
     ATLAS_HEATER_FOR_NOZZLES_ACTIVE: 14
