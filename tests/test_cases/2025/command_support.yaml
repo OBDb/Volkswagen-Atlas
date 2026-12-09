@@ -148,7 +148,7 @@ unsupported_commands_by_ecu:
   - 70B.2218A2
   - 70B.2218A3
   "70E":
-  - 70E.778.221945|fc=1:ATLAS_HEATER_FOR_NOZZLES_ACTIVE
+  - 70E.778.221945
   "710":
   - 710.222A0A
   - 710.77A.222A00
