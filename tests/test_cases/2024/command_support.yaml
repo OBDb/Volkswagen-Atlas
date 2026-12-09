@@ -331,6 +331,9 @@ unsupported_commands_by_ecu:
   - 71E.788.22F105
   "730":
   - 730.738.22F010
+  "740":
+  - 740.748.2201A1
+  - 740.748.2201A3
   "742":
   - 742.7AC.222609
   - 742.7AC.2227D6
@@ -402,6 +405,7 @@ unsupported_commands_by_ecu:
   - 7C6.7CE.22B002
   "7D1":
   - 7D1.7D9.220104
+  - 7D1.7D9.22C101
   "7D4":
   - 7D4.7DC.220101
   "7E0":
@@ -1676,6 +1680,7 @@ unsupported_commands_by_ecu:
   - 7E1.7E9.22F449:ATLAS_ACCEL_PEDAL_POS_7E1
   "7E2":
   - 7E2.7EA.2101
+  - 7E2.7EA.2102
   - 7E2.7EA.22E004
   - 7E2.7EA.22E005
   "7E3":
@@ -1683,6 +1688,7 @@ unsupported_commands_by_ecu:
   - 7E3.7EB.2102
   - 7E3.7EB.22E001
   - 7E3.7EB.22E009
+  - 7E3.7EB.22E100
   "7E4":
   - 7E4.7EC.0131
   - 7E4.7EC.220101
