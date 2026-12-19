@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22105A|fc=1,c=17
+test_cases:
+- expected_values:
+    ATLAS_BATTERY_V: 14.7
+  response: 7E80562105A02DF
+- expected_values:
+    ATLAS_BATTERY_V: 14.78
+  response: 7E80562105A02E3
+- expected_values:
+    ATLAS_BATTERY_V: 14.82
+  response: 7E80562105A02E5

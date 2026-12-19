@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2215D4
+test_cases:
+- expected_values:
+    ATLAS_LAMBDA_OUTPUT: 0.93668
+  response: 7E8056215D477E5
+- expected_values:
+    ATLAS_LAMBDA_OUTPUT: 0.96228
+  response: 7E8056215D47B2C
+- expected_values:
+    ATLAS_LAMBDA_OUTPUT: 0.96664
+  response: 7E8056215D47BBB

@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22121B|din=03
+test_cases:
+- expected_values:
+    ATLAS_POST_INJ_2_7E0: 1.4776
+  response: 7E80562121B0E6E
+- expected_values:
+    ATLAS_POST_INJ_2_7E0: 1.504
+  response: 7E80562121B0EB0
+- expected_values:
+    ATLAS_POST_INJ_2_7E0: 1.5068
+  response: 7E80562121B0EB7

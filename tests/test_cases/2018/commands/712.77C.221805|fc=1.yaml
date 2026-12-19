@@ -1,0 +1,11 @@
+command_id: 712.77C.221805|fc=1
+test_cases:
+- expected_values:
+    ATLAS_STEER_WHL_TQ_SENS_1: 0.47313
+  response: 77C07621805005E0000
+- expected_values:
+    ATLAS_STEER_WHL_TQ_SENS_1: -0.10701
+  response: 77C07621805FFDA0000
+- expected_values:
+    ATLAS_STEER_WHL_TQ_SENS_1: -0.03669
+  response: 77C07621805FFEA0000
