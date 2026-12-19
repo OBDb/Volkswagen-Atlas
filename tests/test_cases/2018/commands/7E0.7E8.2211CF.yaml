@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.2211CF
+test_cases:
+- expected_values:
+    ATLAS_BRAKE_BOOSTER_P: 113.43605
+  response: 7E8056211CF0B58
+- expected_values:
+    ATLAS_BRAKE_BOOSTER_P: 113.47511
+  response: 7E8056211CF0B59
+- expected_values:
+    ATLAS_BRAKE_BOOSTER_P: 113.5923
+  response: 7E8056211CF0B5C
