@@ -1,0 +1,32 @@
+command_id: 70B.775.2218A3|fc=1,f=2025-
+test_cases:
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.5
+    ATLAS_TIRE_T_RR: 5
+  response: |-
+    775100D6218A3123456
+    77521780302192D19FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_T_RR: 6
+  response: |-
+    775100D6218A3123456
+    775217803021A2E19FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_T_RR: 11
+  response: |-
+    775100D6218A3123456
+    775217803021A3319FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.7
+    ATLAS_TIRE_T_RR: 13
+  response: |-
+    775100D6218A3123456
+    775217803021B3519FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_T_RR: null
+  response: |-
+    775100D6218A3123456
+    775217803021AA719FF
