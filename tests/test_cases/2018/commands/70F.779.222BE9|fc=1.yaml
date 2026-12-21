@@ -1,0 +1,8 @@
+command_id: 70F.779.222BE9|fc=1
+test_cases:
+- expected_values:
+    ATLAS_PQ35_HAL_V: 1.7
+  response: 77905622BE91100AAAA
+- expected_values:
+    ATLAS_PQ35_HAL_V: 1.8
+  response: 77905622BE91200AAAA
