@@ -6,3 +6,9 @@ test_cases:
 - expected_values:
     ATLAS_EOT_FC00: 60
   response: 17FE0076056220A10258
+- expected_values:
+    ATLAS_EOT_FC00: 63
+  response: 17FE0076056220A10276
+- expected_values:
+    ATLAS_EOT_FC00: 86
+  response: 17FE0076056220A1035C

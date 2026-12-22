@@ -24,3 +24,15 @@ test_cases:
   response: |-
     775100D6218A223E7A5
     77521C10202163519FF
+- expected_values:
+    ATLAS_TIRE_P_RL: 2.2
+    ATLAS_TIRE_T_RL: 14
+  response: |-
+    775100D6218A223E7A5
+    77521C10202163619FF
+- expected_values:
+    ATLAS_TIRE_P_RL: 2.3
+    ATLAS_TIRE_T_RL: 14
+  response: |-
+    775100D6218A223E7A5
+    77521C10202173619FF
