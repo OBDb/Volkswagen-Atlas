@@ -1,0 +1,8 @@
+command_id: FC00.FE0076.2220A1|ta=76,c=17
+test_cases:
+- expected_values:
+    ATLAS_EOT_FC00: 19
+  response: 17FE0076056220A100BE
+- expected_values:
+    ATLAS_EOT_FC00: 60
+  response: 17FE0076056220A10258

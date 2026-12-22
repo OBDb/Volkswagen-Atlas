@@ -5,22 +5,22 @@
     { "hdr": "7E1", "type": "transmission" }
   ],
   "commands": [
-{ "hdr": "70B", "rax": "775", "fcm1": true, "dbg": true, "cmd": {"22": "18A0"}, "freq": 15,
+{ "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A0"}, "freq": 15, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "ATLAS_TIRE_P_FR", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 25.5,             "div": 10,                             "unit": "bars"    }, "name": "Front right tire pressure",    "suggestedMetric": "frontRightTirePressure"},
     {"id": "ATLAS_TIRE_T_FR", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 215,  "min": -40,            "add": -40, "nullmax": 127, "unit": "celsius" }, "name": "Front right tire temperature", "suggestedMetric": "frontRightTireTemperature"}
   ]},
-{ "hdr": "70B", "rax": "775", "fcm1": true, "dbg": true, "cmd": {"22": "18A1"}, "freq": 15,
+{ "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A1"}, "freq": 15, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "ATLAS_TIRE_P_FL", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 25.5,             "div": 10,                             "unit": "bars"    }, "name": "Front left tire pressure",    "suggestedMetric": "frontLeftTirePressure"},
     {"id": "ATLAS_TIRE_T_FL", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 215,  "min": -40,            "add": -40, "nullmax": 127, "unit": "celsius" }, "name": "Front left tire temperature", "suggestedMetric": "frontLeftTireTemperature"}
   ]},
-{ "hdr": "70B", "rax": "775", "fcm1": true, "dbg": true, "cmd": {"22": "18A2"}, "freq": 15,
+{ "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A2"}, "freq": 15, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "ATLAS_TIRE_P_RL", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 25.5,             "div": 10,                             "unit": "bars"    }, "name": "Rear left tire pressure",    "suggestedMetric": "rearLeftTirePressure"},
     {"id": "ATLAS_TIRE_T_RL", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 215,  "min": -40,            "add": -40, "nullmax": 127, "unit": "celsius" }, "name": "Rear left tire temperature", "suggestedMetric": "rearLeftTireTemperature"}
   ]},
-{ "hdr": "70B", "rax": "775", "fcm1": true, "dbg": true, "cmd": {"22": "18A3"}, "freq": 15,
+{ "hdr": "70B", "rax": "775", "fcm1": true, "cmd": {"22": "18A3"}, "freq": 15, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "ATLAS_TIRE_P_RR", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 25.5,             "div": 10,                             "unit": "bars"    }, "name": "Rear right tire pressure",    "suggestedMetric": "rearRightTirePressure"},
     {"id": "ATLAS_TIRE_T_RR", "path": "Tires", "fmt": {"bix": 56, "len": 8, "max": 215,  "min": -40,            "add": -40, "nullmax": 127, "unit": "celsius" }, "name": "Rear right tire temperature", "suggestedMetric": "rearRightTireTemperature"}
@@ -1817,7 +1817,7 @@
   "signals": [
     {"id": "ATLAS_RADIATOR_FAN_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "div": 100, "unit": "percent" }, "name": "Radiator fan duty"}
   ]},
-{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "dbg": true, "cmd": {"22": "20A1"}, "freq": 5,
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "tst": "76", "cmd": {"22": "20A1"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2025 },
   "signals": [
     {"id": "ATLAS_EOT_FC00", "path": "Engine", "fmt": { "len": 16, "max": 3276.7, "min": -3276.8, "div": 10, "sign": true, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
