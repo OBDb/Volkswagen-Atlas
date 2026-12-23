@@ -4,6 +4,9 @@ test_cases:
     ATLAS_FUEL_CONS: 0
   response: 7E80562113F0000
 - expected_values:
+    ATLAS_FUEL_CONS: 0
+  response: 7E80562113F00005555
+- expected_values:
     ATLAS_FUEL_CONS: 17.91
   response: 7E80562113F06FF
 - expected_values:

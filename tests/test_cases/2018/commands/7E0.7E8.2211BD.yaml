@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     ATLAS_EOT_ECM: 86.9
   response: 7E8056211BD0E10
+- expected_values:
+    ATLAS_EOT_ECM: 89.2
+  response: 7E8056211BD0E275555
+- expected_values:
+    ATLAS_EOT_ECM: 93.4
+  response: 7E8056211BD0E515555

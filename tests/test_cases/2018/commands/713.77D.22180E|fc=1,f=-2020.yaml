@@ -14,6 +14,10 @@ test_cases:
   response: 77D0762180E8001AA06
 - expected_values:
     ATLAS_BDD_ACTIVE: 0
+    ATLAS_BDD_ODO: 172778
+  response: 77D0762180E8002A2EA
+- expected_values:
+    ATLAS_BDD_ACTIVE: 0
     ATLAS_BDD_ODO: 188924
   response: 77D0762180E8002E1FC
 - expected_values:

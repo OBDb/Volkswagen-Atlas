@@ -30,3 +30,20 @@ test_cases:
   response: |-
     775100D6218A323E8CA
     77521730302173719FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.3
+    ATLAS_TIRE_T_RR: 16
+  response: |-
+    775100D6218A323E8CA
+    77521730302173819FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.3
+    ATLAS_TIRE_T_RR: 17
+  response: |-
+    775100D6218A323E8CA
+    77521730302173919FF
+- expected_values:
+    ATLAS_TIRE_P_RR: 2.3
+  response: |-
+    775100D6218A323E8CA
+    7752173030217A719FF

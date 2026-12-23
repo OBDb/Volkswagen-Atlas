@@ -4,6 +4,12 @@ test_cases:
     ATLAS_VPWR: 8.82
   response: 7E80562F4422274
 - expected_values:
+    ATLAS_VPWR: 12.18
+  response: 7E80562F4422F945555
+- expected_values:
+    ATLAS_VPWR: 12.26
+  response: 7E80562F4422FE45555
+- expected_values:
     ATLAS_VPWR: 14.08
   response: 7E80562F4423700
 - expected_values:

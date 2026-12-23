@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     ATLAS_WARM_UPS: 255
   response: 7E80462F430FF
+- expected_values:
+    ATLAS_WARM_UPS: 255
+  response: 7E80462F430FF555555

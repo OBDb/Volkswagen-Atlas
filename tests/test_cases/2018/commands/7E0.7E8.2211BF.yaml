@@ -4,5 +4,8 @@ test_cases:
     ATLAS_PQ35_FUEL_P_REG: 0
   response: 7E8056211BF0000
 - expected_values:
+    ATLAS_PQ35_FUEL_P_REG: 0.46
+  response: 7E8056211BF002E5555
+- expected_values:
     ATLAS_PQ35_FUEL_P_REG: 0.63
   response: 7E8056211BF003F

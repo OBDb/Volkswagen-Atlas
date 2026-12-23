@@ -1,6 +1,9 @@
 command_id: 70F.779.222BF3|fc=1
 test_cases:
 - expected_values:
+    ATLAS_PQ35_HAL_DUTY: 0
+  response: 77905622BF30000AAAA
+- expected_values:
     ATLAS_PQ35_HAL_DUTY: 1.18106
   response: 77905622BF30300AAAA
 - expected_values:

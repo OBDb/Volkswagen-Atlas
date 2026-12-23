@@ -1,5 +1,8 @@
 command_id: 714.77E.2222B8|fc=1
 test_cases:
 - expected_values:
+    ATLAS_ODO_MILEAGE_HR: 173983.076
+  response: 77E076222B80A5EC564
+- expected_values:
     ATLAS_ODO_MILEAGE_HR: 241316.158
   response: 77E076222B80E62313E

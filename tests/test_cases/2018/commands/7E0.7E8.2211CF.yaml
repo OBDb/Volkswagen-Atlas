@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATLAS_BRAKE_BOOSTER_P: 113.5923
   response: 7E8056211CF0B5C
+- expected_values:
+    ATLAS_BRAKE_BOOSTER_P: 488.47031
+  response: 7E8056211CF30D95555
