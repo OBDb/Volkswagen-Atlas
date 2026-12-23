@@ -4,6 +4,9 @@ test_cases:
     ATLAS_TORQUE_CONVERTER_SLIP_TCM: 0
   response: '7E9056221310000'
 - expected_values:
+    ATLAS_TORQUE_CONVERTER_SLIP_TCM: 0
+  response: 7E9056221310000AAAA
+- expected_values:
     ATLAS_TORQUE_CONVERTER_SLIP_TCM: 255
   response: 7E90562213100FF
 - expected_values:

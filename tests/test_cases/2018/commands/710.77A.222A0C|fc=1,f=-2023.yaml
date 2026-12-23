@@ -4,5 +4,11 @@ test_cases:
     ATLAS_BAT_SOC: 39
   response: 77A04622A0C27
 - expected_values:
+    ATLAS_BAT_SOC: 63
+  response: 77A04622A0C3FAAAAAA
+- expected_values:
+    ATLAS_BAT_SOC: 65
+  response: 77A04622A0C41AAAAAA
+- expected_values:
     ATLAS_BAT_SOC: 100
   response: 77A04622A0C64

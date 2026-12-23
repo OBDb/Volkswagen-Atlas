@@ -4,5 +4,8 @@ test_cases:
     ATLAS_AAT: 12
   response: 7B00462260918
 - expected_values:
+    ATLAS_AAT: 16.5
+  response: 7B00462260921AAAAAA
+- expected_values:
     ATLAS_AAT: 41.5
   response: 7B00462260953

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     ATLAS_ODO_MILEAGE_HR: 39631.331
   response: 77E076222B8025CB9E3
+- expected_values:
+    ATLAS_ODO_MILEAGE_HR: 41633.973
+  response: 77E076222B8027B48B5

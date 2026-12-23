@@ -4,5 +4,8 @@ test_cases:
     ATLAS_AC_COMP_T: 0
   response: '7E8056210020000'
 - expected_values:
+    ATLAS_AC_COMP_T: 0
+  response: '7E80562100200005555'
+- expected_values:
     ATLAS_AC_COMP_T: 17.6
   response: 7E80562100200B0

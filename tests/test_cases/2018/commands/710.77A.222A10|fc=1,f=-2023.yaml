@@ -19,6 +19,9 @@ test_cases:
     ATLAS_BAT_V_AT_REST: 12.3
   response: 77A04622A1021
 - expected_values:
+    ATLAS_BAT_V_AT_REST: 12.3
+  response: 77A04622A1021AAAAAA
+- expected_values:
     ATLAS_BAT_V_AT_REST: 12.4
   response: 77A04622A1022
 - expected_values:

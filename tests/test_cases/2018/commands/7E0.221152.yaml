@@ -10,5 +10,8 @@ test_cases:
     ATLAS_MISFIRES__CYL__2: 6414
   response: 7E805621152190E
 - expected_values:
+    ATLAS_MISFIRES__CYL__2: 12093
+  response: 7E8056211522F3D5555
+- expected_values:
     ATLAS_MISFIRES__CYL__2: 21643
   response: 7E805621152548B

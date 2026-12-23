@@ -7,6 +7,9 @@ test_cases:
     ATLAS_OIL_CRIT: 3.2768
   response: 7E8056211BB2000
 - expected_values:
+    ATLAS_OIL_CRIT: 3.2972
+  response: 7E8056211BB20335555
+- expected_values:
     ATLAS_OIL_CRIT: 3.3788
   response: 7E8056211BB20FF
 - expected_values:
