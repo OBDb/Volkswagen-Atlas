@@ -7,8 +7,8 @@ test_cases:
     ATLAS_BATTERY_V: 11.92
   response: 7E80562105A02545555
 - expected_values:
-    ATLAS_BATTERY_V: 12.26
-  response: 7E80562105A02655555
+    ATLAS_BATTERY_V: 14.66
+  response: 7E80562105A02DD5555
 - expected_values:
     ATLAS_BATTERY_V: 14.7
   response: 7E80562105A02DF
