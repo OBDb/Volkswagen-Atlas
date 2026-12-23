@@ -7,8 +7,8 @@ test_cases:
     ATLAS_VSS: 0
   response: 7E80462F40D00555555
 - expected_values:
-    ATLAS_VSS: 80
-  response: 7E80462F40D50555555
+    ATLAS_VSS: 88
+  response: 7E80462F40D58555555
 - expected_values:
     ATLAS_VSS: 135
   response: 7E80462F40D87
