@@ -396,6 +396,7 @@ unsupported_commands_by_ecu:
   - 70B.2218A1
   - 70B.2218A2
   - 70B.2218A3
+  - 70B.775.2218A0|fc=1:ATLAS_TIRE_P_FR,ATLAS_TIRE_T_FR
   "70E":
   - 70E.778.222605
   - 70E.778.222606
