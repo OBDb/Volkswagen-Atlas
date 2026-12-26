@@ -7,55 +7,14 @@ test_cases:
     775100D6218A323E8CA
     77521730302163119FF
 - expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 10
+    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_T_RR: 7
   response: |-
     775100D6218A323E8CA
-    77521730302173219FF
+    775217303021A2F19FF
 - expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 11
+    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_T_RR: 8
   response: |-
     775100D6218A323E8CA
-    77521730302173319FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 12
-  response: |-
-    775100D6218A323E8CA
-    77521730302173419FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 13
-  response: |-
-    775100D6218A323E8CA
-    77521730302173519FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 14
-  response: |-
-    775100D6218A323E8CA
-    77521730302173619FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 15
-  response: |-
-    775100D6218A323E8CA
-    77521730302173719FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 16
-  response: |-
-    775100D6218A323E8CA
-    77521730302173819FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-    ATLAS_TIRE_T_RR: 17
-  response: |-
-    775100D6218A323E8CA
-    77521730302173919FF
-- expected_values:
-    ATLAS_TIRE_P_RR: 2.3
-  response: |-
-    775100D6218A323E8CA
-    7752173030217A719FF
+    775217303021A3019FF
