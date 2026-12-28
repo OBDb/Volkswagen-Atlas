@@ -4,5 +4,5 @@ test_cases:
     ATLAS_BAT_SOC: 54
   response: 77A04622A0C36
 - expected_values:
-    ATLAS_BAT_SOC: 77
-  response: 77A04622A0C4D
+    ATLAS_BAT_SOC: 100
+  response: 77A04622A0C64
