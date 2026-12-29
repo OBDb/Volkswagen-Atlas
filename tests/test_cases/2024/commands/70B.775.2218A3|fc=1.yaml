@@ -13,11 +13,11 @@ test_cases:
     775100D6218A323E8CA
     77521730302192F19FF
 - expected_values:
-    ATLAS_TIRE_P_RR: 2.6
+    ATLAS_TIRE_P_RR: 2.5
     ATLAS_TIRE_T_RR: 8
   response: |-
     775100D6218A323E8CA
-    775217303021A3019FF
+    77521730302193019FF
 - expected_values:
     ATLAS_TIRE_P_RR: 2.7
   response: |-
